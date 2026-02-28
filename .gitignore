@@ -1,0 +1,30 @@
+# Kompilierte Dateien und Binaries
+build/
+cmake-build-debug/
+bin/
+*.o
+*.a
+*.so
+main
+PSE
+pse25
+
+# IDE Dateien
+.idea/
+.vscode/
+*.swp
+*.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Generierte Doku (Doxygen)
+html/
+latex/
+
+# Laufzeit-Dateien
+src/last_request.bin
+
+# Optionale Sicherheit (wenn du htpasswd lokal behalten willst)
+# htpasswd/htpasswd
